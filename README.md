@@ -1,7 +1,3 @@
-# Time-Dependent-Schrodinger-Equation-Simulation
-Numerical simulation of one-dimensional quantum wave packet evolution using the Crank–Nicolson method and Python.
-
-
 # Numerical Solution of the Time-Dependent Schrödinger Equation
 
 ## Overview
